@@ -1,5 +1,3 @@
-# Achievements
-
 Currently this mod adds 5 new achievements to the game. Only achievements added by the mod are obtainable while playing with the mod loaded. <br>
 
 

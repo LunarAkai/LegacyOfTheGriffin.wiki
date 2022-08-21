@@ -1,0 +1,5 @@
+![](https://camo.githubusercontent.com/b28c9c598ff33f58bb858426efce357cd433075190e6e543c7be26745ad5fc63/68747470733a2f2f7062732e7477696d672e636f6d2f70726f66696c655f62616e6e6572732f313437383833303532343734373732323735332f313634313431363035372f3135303078353030)
+
+# "Legacy of the Griffin" - Wiki
+
+"Legacy of the Griffin" is a EU4 Alt History Mod, focused mostly around the Baltic region & Germany.

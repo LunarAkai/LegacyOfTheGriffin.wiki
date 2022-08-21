@@ -1,0 +1,3 @@
+Disclaimer: "Legacy of the Griffin" (LGR) is a mod created by me ("LunarAkai") for the Game "Europa Universalis 4" (EU4). EU4 is published by [Paradox Interactive AB](https://www.paradoxinteractive.com/) and developed by Paradox Development Studio / Paradox Tinto. For further information please read the [Paradox Mod Policy](https://www.paradoxplaza.com/mod-static-info-ca.html)
+
+[Impressum](https://lunarakai.de/pages/impressum.html)
